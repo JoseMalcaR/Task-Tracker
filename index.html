@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Tracker MVC (ES6 Modules)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Task Tracker (MVC)</h1>
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Escribe una tarea...">
+      <button id="addTaskBtn">Agregar</button>
+    </div>
+    <ul id="taskList"></ul>
+  </div>
+
+  <!-- Cargamos el controlador como módulo -->
+  <script type="module" src="js/controller.js"></script>
+</body>
+</html>
